@@ -1,0 +1,17 @@
+{
+  "name": "reddit-value-scout",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "OAuth Reddit scout: subscribed subreddits, comment skim, notify on threads where you might add value",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "auth": "node src/auth.mjs",
+    "scan": "node src/scan.mjs"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  }
+}
